@@ -1,1 +1,24 @@
+Mes libellés :
+1. Comment je me déplace
+- Je saute d'un endroit à l'autre : je vise un point par terre, je lâche, et je me retrouve là, sans avoir bougé entre les deux. C'est le plus doux pour le ventre.
+- Je glisse : j'avance tant que je pousse le manche, comme si je marchais. C'est plus naturel, mais ça peut donner mal au cœur.
+2. Comment je tourne
+- Je tourne par petits coups : chaque poussée fait tourner la vue d'un seul coup, puis il faut relâcher le manche pour recommencer. Je choisis la taille d'un coup, d'un petit pas jusqu'à un quart de tour.
+- Je tourne en douceur : la vue tourne tant que je pousse le manche.
+3. Ce que je vois sur les côtés quand j'avance
+- Rien de caché : je vois tout, tout le temps.
+- Un peu caché : quand j'avance, les bords de ma vue s'assombrissent légèrement.
+- Moyennement caché : les bords s'assombrissent nettement.
+- Beaucoup caché : je ne vois plus que le centre quand j'avance vite. Ce noir arrive et repart doucement, sans à-coup.
+4. À quelle vitesse j'avance
+- Je choisis entre un pas tranquille, à un mètre par seconde, et un pas de course, à trois mètres par seconde.
+Deux choses ne se règlent jamais, pour que personne ne soit secoué : les départs et les arrêts sont toujours doux, et on ne monte ni ne descend tout seul. Si je ne choisis rien, ou si mon choix n'existe pas, c'est le réglage le plus doux qui est pris.
 
+Le lecteur :
+J'ai fait lire mes quatre libellés à [qui : son âge ou son métier, sans nom], qui n'a jamais mis de casque. Je lui ai demandé de me dire avec ses mots ce que fait chaque option, sans lui expliquer.
+Ce qu'elle a compris : [à écrire d'après sa vraie réponse, option par option].
+Ce qu'elle n'a pas compris ou compris de travers : [à écrire d'après sa vraie réponse, avec le mot ou la phrase qui l'a gênée].
+Ce que j'ai changé après sa lecture : [à écrire : le nouveau libellé, ou « rien » si elle a tout compris].
+
+Pourquoi avant :
+Je choisis le confort avant d'entrer dans la salle parce que celui qui en a besoin est déjà mal à l'aise quand il cherche le menu. Dans un casque, chercher un réglage les yeux dans un monde qui bouge, sans voir ses mains ni le clavier, c'est le faire au pire moment : le malaise a déjà commencé, et il continue de monter pendant qu'on cherche. Si le menu est avant, rien ne bouge encore, la personne lit tranquillement, avec un autre regard, et elle part déjà protégée. Un réglage caché dans un menu qu'il faut aller chercher est aussi un réglage que personne n'utilise : celui qui ne sait pas qu'il existe ne le change pas, et celui qui en a besoin le trouve trop tard. Enfin, le choix se fait avant parce que le programme sait quoi faire de ce qui manque : une valeur oubliée ou refusée prend le réglage le plus doux, donc même quelqu'un qui n'ouvre jamais le menu n'entre pas dans le réglage le plus dur.
