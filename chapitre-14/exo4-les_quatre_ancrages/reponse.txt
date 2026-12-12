@@ -1,1 +1,11 @@
+La carte du lieu :  l'ancrage à la main.
+Une carte qu'on consulte de temps en temps n'a pas besoin d'être là tout le temps : on la sort comme une montre ou une tablette,
+on la regarde, on la baisse. Au monde, elle resterait au mur et il faudrait retourner la chercher.
 
+Le corps : à l'image 2, seule la tête a tourné d'un quart de tour.
+Le panneau du corps ne bouge pas : il reste en (0, -400), car il suit la position de la tête et jamais son lacet.
+Il est donc HORS, puisque la tête ne regarde plus dans sa direction. C'est ce qu'on veut : comme une ceinture d'outils,
+il est là quand on baisse les yeux ou qu'on se retourne vers lui, et il ne reste pas collé devant le regard.
+
+La tête : le panneau ancré à la tête est toujours VU parce qu'il tourne avec la tête et garde la même place dans la vue.
+Mais VU ne veut pas dire lisible : dès qu'on tourne les yeux ou la tête vers lui, il tourne aussi et fuit. On ne peut jamais l'amener au centre du regard, donc on ne peut pas le lire confortablement.
