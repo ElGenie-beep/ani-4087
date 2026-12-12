@@ -1,1 +1,7 @@
+Entend : aux images 4 à 6, le visiteur a avancé de quatre mètres, mais l'auditeur SANS est resté au point de départ. Il entend la source encore à 3000 mm, comme si elle était toujours loin, alors qu'elle est à environ un mètre de lui. À l'image 5, la source est un peu à gauche du visiteur, mais l'auditeur SANS la place à droite .
 
+La correction : auditeur.position = tete.position + decalageMonde;
+
+Personne ne le signale : le module audio reçoit une position valide et fait le calcul normalement.
+Il n'a aucun moyen de savoir que le visiteur a bougé ailleurs.
+Le programme ne plante pas et aucun message n'apparaît : le son est simplement faux.
