@@ -1,1 +1,10 @@
+Un rayon : entre les positions 3 et 4, le volume passe d'un coup de 300 à 1000 millièmes, soit un saut de 700. 
+On entend le son bondir de fort étouffé à plein volume.  faux, car dans la réalité le son revient progressivement quand on approche de la porte.
 
+La porte ouverte : à la position 3, le rayon seul vers la source est bloqué par le mur.
+Mais deux des trois rayons passent par la porte, donc b3 vaut 1 et non 3. 
+Le volume est à 767 et la coupure à 699 : on entend déjà une partie du son qui passe par l'ouverture.
+
+Loin ou caché : un son lointain est seulement plus faible : l'air l'atténue peu à peu, mais il garde ses aigus.
+Un son caché derrière un mur perd surtout ses aigus : le mur laisse passer les basses et arrête les hautes fréquences.
+Le module baisse donc aussi la fréquence de coupure du passe-bas, pour que le son paraisse étouffé.
