@@ -1,1 +1,5 @@
+Avec la borne : pendant la coupure, la personne continue d'avancer à 1,2 mm par milliseconde pendant 100 ms, de 60 à 180 mm (instants 50 à 150),  elle s'arrête à 180 mm et reste immobile de 200 à 1000 ms. À partir de 1100 ms, le silence dépasse 1000 ms : elle n'est plus dessinée du tout (ABSENT) jusqu'à 2000 ms.
 
+Sans la borne : la personne glisse sans fin à la même vitesse : 1200 mm à 1000 ms, 1920 mm à 1600 ms, puis 2040 mm à 1700 ms. Elle sort de la salle (demi-largeur 2000 mm) entre 1600 et 1700 ms, d'après mes instants, à 1700 ms. Le calcul exact donne environ 1667 ms.
+
+Plausible : une personne dont on n'a plus de nouvelles depuis cent millisecondes peut raisonnablement avoir continué son mouvement, mais pas pendant des secondes : une tête qui glisse sans fin traverse les murs et sort de la salle, ce qui est visiblement faux. Une tête arrêtée est plus acceptable. On finit par la retirer, parce qu'un silence prolongé veut dire qu'elle est partie : personne ne prévient en réseau.
