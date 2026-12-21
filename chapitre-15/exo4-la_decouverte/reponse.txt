@@ -1,1 +1,5 @@
+Le silence : en réseau, personne ne prévient quand il s'en va. Un ordinateur débranché, un WiFi qui coupe ou une application fermée brutalement n'envoient aucun message d'au revoir. La seule preuve qu'un hôte est encore là, c'est qu'il continue d'émettre ses balises. On retire donc un hôte par son âge 
 
+Le délai : B02 a envoyé sa dernière balise à 1400 ms et il est retiré à 4500 ms, soit 3100 ms plus tard. C'est plus que T (3000) pour deux raisons. À 4400 ms son âge vaut exactement 3000 : ce n'est pas strictement plus grand que T, donc il est encore là. Et on ne vérifie les âges qu'au moment d'un événement : le premier événement après 4400 est la balise de 4500.
+
+Le diagnostic : j'essaie d'abord la connexion directe par adresse IP saisie à la main. Si elle marche alors qu'aucun hôte n'apparaît dans la liste, la faute vient du réseau (diffusion bloquée) et pas de mon code. Si la connexion directe échoue aussi,  soupçonnons un pare-feu qui bloque le port ou deux réseaux séparés.
