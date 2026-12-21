@@ -1,1 +1,9 @@
+La course : les deux personnes envoient PRENDRE à l'instant 0, mais la personne 1 est à 5 ms de l'hôte et la personne 2 à 30 ms. Le message de la 1 arrive à 5 ms,
+celui de la 2 à 30 ms. L'hôte traite dans l'ordre d'arrivée : la 1 obtient l'objet (ACCORDE) et la 2 est refusée.
 
+
+L'arbitre : si chacun décidait seul, dès sa saisie, sans attendre l'hôte, les deux croiraient avoir l'objet.
+Il y aurait deux propriétaires à la fois, chacun enverrait sa position de l'objet, et l'objet serait tiré dans deux directions différentes.
+Avec un seul arbitre, un seul propriétaire existe à tout moment.
+
+L'injustice : la personne 1 envoie PRENDRE à 200 ms, il arrive à 205 ms. Mais la personne 2 a lâché l'objet à 200 ms, et son message de lâcher met 30 ms à arriver : il n'arrive qu'à 230 ms, il est encore en route. À 205 ms, l'hôte croit donc toujours que la 2 possède l'objet et refuse la 1, alors qu'au moment où elle a envoyé son message, l'objet était déjà lâché de son point de vue. Elle doit renvoyer sa demande.
