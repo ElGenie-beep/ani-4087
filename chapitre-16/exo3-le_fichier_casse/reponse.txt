@@ -1,1 +1,11 @@
+La taille nulle :
+Le chargeur ignore la ligne. Un élément de taille nulle (ou négative) n'a pas de volume : le charger donnerait un objet invisible ou une division par zéro plus loin, et on ne pourrait pas deviner la taille voulue.
 
+L'orientation :
+Si la norme est quasi nulle, la ligne est ignorée, car il n'existe aucune orientation à retrouver.
+Si la norme est seulement un peu fausse, le chargeur corrige en divisant par la norme et l'affiche (CORRIGEE).
+L'objet est gardé et la correction est visible, donc le fichier n'est pas modifié en cachette.
+
+La ligne tronquée :
+Le chargeur ignore la ligne (TRONQUEE). Une ligne qui a perdu des mots a perdu des valeurs, et lui en inventer reviendrait à placer l'objet au hasard.
+Le reste du lieu est chargé, et le compte des lignes ignorées permet de repérer la perte.
