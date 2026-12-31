@@ -1,1 +1,11 @@
+Date de création :
+31 décembre 2026
 
+Empreinte :
+SHA256 : 1F:85:B1:E3:E6:12:22:D0:B8:5A:19:1A:C8:57:99:18:AA:AB:DD:BC:95:25:1B:E4:3A:FE:FD:83:56:7C:4B:72
+
+Les trois copies :
+Pour l'instant, une seule copie existe : sur mon ordinateur, dans le dossier C:\Users\EL GENIE\cles, en dehors de mon dépôt de code. Les deux autres copies ne sont pas encore faites.
+
+Le mot de passe :
+Il est rangé dans le gestionnaire de mots de passe de mon ordinateur, et non dans le dossier cles où se trouve la clé. Je ne l'écris pas dans ce rendu, pour qu'une personne qui trouve la clé ne trouve pas aussi son mot de passe.
