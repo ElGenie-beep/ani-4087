@@ -1,1 +1,7 @@
 
+La scène 2 coûte 18,0 ms en mise au point, ce qui dépasse le budget de 11,1 ms à 90 images par seconde. 
+En livrable elle coûte 10,4 ms, donc elle tient. 
+
+On mesure :
+Désormais  mesure la configuration livrable, Release, parce que c'est elle qui tourne chez l'utilisateur. 
+Une mesure en mise au point crée de fausses alertes et peut cacher de vrais problèmes. Ici, les scènes 3 et 5 sont trop lentes dans les deux configurations .
