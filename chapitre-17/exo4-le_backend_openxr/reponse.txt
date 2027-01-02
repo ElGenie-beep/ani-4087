@@ -1,1 +1,12 @@
+L'interface :
+Une application qui tourne sur le casque sans une ligne modifiée prouve qu'elle ne dépend que de l'interface Backend, et pas du matériel. 
+Le casque, le simulateur et le logiciel sont interchangeables pour elle.
 
+L'ordre :
+PRESSE a un runtime et une liaison possible, mais sa session est créée après le périphérique graphique (ordre D).
+Le matériel impose l'ordre inverse : la session d'abord, puis le périphérique. La liaison échoue donc (ECHEC_ORDRE) alors que le casque est là, et on redescend au simulateur.
+
+Le repli :
+Le programme ne s'arrête jamais faute de casque, parce que l'application doit pouvoir tourner sans lui, sur le simulateur ou en logiciel. 
+Avant de redescendre, le repli doit détruire ce que la tentative a déjà créé : la session, le périphérique graphique et le runtime chargé.
+Sinon ils restent à moitié ouverts et gênent le backend suivant.
