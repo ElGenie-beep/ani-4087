@@ -1,1 +1,15 @@
+Le hasard :
+ formerais les deux groupes par tirage au sort :  numérote les participante tire au hasard qui va dans le lieu virtuel et qui va avec la notice, et  garde des groupes de taille proche.
+ Le hasard répartit de la même façon dans les deux groupes les différences que  ne peux pas voir : le niveau de départ, la motivation, l'âge, l'aisance avec la technique. Si  laissais chacun choisir son groupe, les plus curieux ou les plus à l'aise iraient au lieu virtuel, et leur meilleure note viendrait d'eux, pas du lieu.
+ Le tirage au sort rend les deux groupes comparables.
 
+La mesure :
+Juste après la séance, le lieu virtuel gagne nettement : 35 paires gagnées pour 0 perdue, moyenne 15,8 contre 12,0.
+Une semaine plus tard, les moyennes sont égales (11,5 et 11,5) et les paires aussi (13 gagnées, 13 perdues) : le verdict est INDISTINCT.
+L'écart du premier jour disparaît donc avec le temps.
+La séance différée compte le plus, parce que apprendre un geste, c'est le retenir et savoir le refaire plus tard, pas seulement réussir le jour même.
+Un résultat indistinct bien mesuré est un vrai résultat .
+
+Les biais :
+Le premier est la nouveauté : un lieu virtuel est nouveau et amusant, les participants sont plus attentifs et plus motivés juste après, ce qui flatte la note du premier jour sans prouver qu'ils ont mieux appris. 
+Le second est l'auteur qui mesure : si la personne qui a construit le lieu virtuel est aussi celle qui note, elle connaît les groupes, veut que son travail marche, et peut noter plus généreusement sans le vouloir.
