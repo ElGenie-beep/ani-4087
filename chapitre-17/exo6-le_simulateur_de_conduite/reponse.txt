@@ -1,1 +1,13 @@
+Le conflit :
+INSTANTANE passe parce que ses conflits sont isolés : un cran d'accélération et deux rotations, séparés par des pas calmes.
+Sa plus longue suite de conflit dure 100 ms, sous la limite de 500 ms.
+REALISTE accélère sept pas de suite : 700 ms de désaccord continu, et il est pénible. Ce qui rend malade n'est donc pas la brutalité du changement, mais la durée du désaccord entre ce que voient les yeux et ce que sent le corps.
 
+Le repère :
+Un poste de conduite visible, avec volant et tableau de bord, donne aux yeux un repère fixe qui reste immobile par rapport au corps.
+Le décor défile, mais le poste ne bouge pas, et cela réduit le désaccord entre la vue et l'oreille interne.
+
+Les essais :
+ simulateur doit être essayé par des personnes extérieures au cours, qui ne savent pas ce que  réglé ni ce qu'il faut regarder.
+ Mes camarades connaissent déjà le système et s'y sont habitués, donc ils sont moins sensibles et ils savent ce qui doit se passer. 
+ Et la gêne varie beaucoup d'une personne à l'autre.
